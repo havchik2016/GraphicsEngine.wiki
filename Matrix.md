@@ -15,7 +15,7 @@ This page contains information about class "Matrix". Matrices are basic algebrai
 - `addition(other: Matrix) -> Matrix` &mdash; returns the result of adding one matrix to another, if possible;
 - `multiplication(other: Matrix | int | float) -> Matrix` &mdash; returns the result of multiplying the matrix with another element, if possible;
 - `get_minor(rows: list[int], cols: list[int]) -> Matrix` &mdash; returns a minor, that results from excluding row indices in `rows` and column indices in `cols`, if possible;
-- `determinant() -> float` &mdash; returns the determinant of a matrix, if possible;
+- `determinant() -> float` &mdash; returns the determinant of a matrix, if it's a square matrix, returns 0 otherwise;
 - `inverse() -> Matrix` &mdash; returns the inverse matrix to given matrix, if it exists;
 - `transpose() -> Matrix` &mdash; returns the tranposition of a given matrix;
 - `norm() -> float` &mdash; returns $\sqrt{\sum\limits_{i=1}^{n} \sum\limits_{j=1}^{m} a_{ij}^2}$, where $a_{ij}$ is an element on the intersection of the `i`th row and `j`th column of the matrix;
